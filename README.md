@@ -17,7 +17,7 @@ resource "aws_s3_bucket" "buckets" {
     Name        = var.s3_buckets[count.index]
     Environment = "Development"
   }
-}
+}.
 ```
 
 ```
@@ -33,7 +33,7 @@ resource "aws_s3_bucket" "my_bucket" {
     Name        = "MyTerraformS3Bucket"
     Environment = "Dev"
   }
-}
+}.
 
 # Enable Versioning
 resource "aws_s3_bucket_versioning" "versioning" {
